@@ -70,12 +70,23 @@ html[data-paper="a4"] {
 }
 
 @media print {
+  *, *::before, *::after {
+    box-sizing: border-box !important;
+  }
+
   html, body {
+    width: 100% !important;
+    height: auto !important;
     margin: 0 !important;
     padding: 0 !important;
     background: white !important;
+    overflow: visible !important;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+  }
+
+  body > div {
+    min-height: 0 !important;
   }
 
   .resume-chrome {
@@ -83,17 +94,30 @@ html[data-paper="a4"] {
   }
 
   .resume-stage {
+    display: block !important;
     margin: 0 !important;
     padding: 0 !important;
   }
 
   .resume-sheet {
+    display: block !important;
     margin: 0 !important;
+    padding: 12.7mm !important; /* 0.5in */
     width: 100% !important;
     height: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
     max-height: none !important;
     border: none !important;
     box-shadow: none !important;
     border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Hide Next.js injected elements */
+  nextjs-portal,
+  next-route-announcer,
+  #__next-build-watcher {
+    display: none !important;
   }
 }
