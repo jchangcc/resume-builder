@@ -240,15 +240,6 @@ export function ResumePage({
                       />
 
                       <Experience
-                        title="Flexile - Payroll & Equity Platform"
-                        period="2025"
-                        bullets={[
-                          "Designed and shipped payment flows and equity management tools for Flexile.",
-                        ]}
-                        variant="paragraph"
-                      />
-
-                      <Experience
                         title="Procreate Help Center Redesign"
                         period="2025"
                         bullets={[
