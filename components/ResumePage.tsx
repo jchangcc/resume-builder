@@ -204,7 +204,7 @@ export function ResumePage({
                   <h2 className="mb-2 text-base font-semibold">
                     Skills & Tools
                   </h2>
-                  <p className="text-sm">Cursor, Figma, Claude Code, v0</p>
+                  <p className="text-sm">Claude, Figma, Paper</p>
                 </div>
                 <section>
                   <div className="mb-5">
