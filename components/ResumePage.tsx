@@ -26,12 +26,11 @@ export function ResumePage({
 
   const handlePrintClick = () => {
     document.title = documentTitle;
-    document.documentElement.dataset.paper = paperSize;
     window.print();
   };
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div data-paper={paperSize} className="resume-page min-h-screen bg-background text-foreground">
       <div className="resume-chrome fixed inset-x-4 top-4 z-10 flex flex-wrap items-center gap-2">
         <Button
           variant={variant === "public" ? "default" : "outline"}
@@ -69,11 +68,7 @@ export function ResumePage({
       <div className="resume-stage mx-auto p-6">
         <div
           data-resume-sheet
-          className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 rounded-xl shadow-lg ${
-            paperSize === "letter"
-              ? "h-[279.4mm] w-[215.9mm]"
-              : "h-[297mm] w-[210mm]"
-          }`}
+          className="resume-sheet mx-auto bg-background border-2 border-gray-200 rounded-xl shadow-lg"
         >
           <header className="mb-6">
             <h1 className="mb-2 text-3xl font-semibold tracking-tight">
@@ -98,7 +93,7 @@ export function ResumePage({
             <div className="mb-6 border-b border-gray-300" />
           ) : null}
 
-          <div className="grid grid-cols-[1fr_1fr] gap-10 mb-3">
+          <div className="grid grid-cols-[1fr_1fr] gap-10">
             <section>
               <div className="mb-5">
                 <h2 className="mb-2 text-base font-semibold">Education</h2>
@@ -144,7 +139,6 @@ export function ResumePage({
                 <p className="text-sm">Claude, Figma, Paper</p>
               </div>
               <section>
-                <div className="mb-5">
                   <h2 className="mb-2 text-base font-semibold">Projects</h2>
 
                   <div className="space-y-3">
@@ -211,7 +205,6 @@ export function ResumePage({
                       variant="paragraph"
                     />
                   </div>
-                </div>
               </section>
             </div>
           </div>

@@ -36,47 +36,63 @@
   }
 }
 
+.resume-page {
+  --paper-width: 8.5in;
+  --paper-height: 11in;
+  --sheet-padding: 3.5rem;
+}
+
+.resume-page[data-paper="a4"] {
+  --paper-width: 210mm;
+  --paper-height: 297mm;
+  page: resume-a4;
+}
+
+.resume-sheet {
+  width: var(--paper-width);
+  height: var(--paper-height);
+  padding: var(--sheet-padding);
+}
+
 @page {
   size: letter;
   margin: 0;
 }
 
-html[data-paper="a4"] {
-  @page {
-    size: A4;
-  }
+@page resume-a4 {
+  size: A4;
+  margin: 0;
 }
 
 @media print {
-  html, body, body * {
-    min-height: 0 !important;
+  .resume-page {
+    min-height: 0;
   }
 
-  html, body {
-    margin: 0 !important;
-    padding: 0 !important;
-    background: white !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
+  body {
+    print-color-adjust: exact;
   }
 
-  .resume-chrome {
-    display: none !important;
+  .resume-chrome,
+  nextjs-portal {
+    display: none;
   }
 
   .resume-stage {
-    margin: 0 !important;
-    padding: 0 !important;
+    margin: 0;
+    padding: 0;
   }
 
   .resume-sheet {
-    margin: 0 !important;
-    padding: 12.7mm !important;
-    width: auto !important;
-    height: auto !important;
-    max-width: none !important;
-    border: none !important;
-    box-shadow: none !important;
-    border-radius: 0 !important;
+    width: auto;
+    height: auto;
+    margin: 0;
+    /* The print viewport is the printable area. Count the printer's
+       margins toward the preview inset rather than adding them to it. */
+    padding-block: max(0px, calc(var(--sheet-padding) + (100vh - var(--paper-height)) / 2));
+    padding-inline: max(0px, calc(var(--sheet-padding) + (100% - var(--paper-width)) / 2));
+    border-color: transparent;
+    border-radius: 0;
+    box-shadow: none;
   }
 }
