@@ -150,8 +150,8 @@ export function ResumePage({
                   jchang.cc
                 </a>{" "}
                 <span className="text-xs font-medium">|</span>
-                <a href="mailto:jason@jchang.cc" className="underline">
-                  jason@jchang.cc
+                <a href="mailto:hi@jchang.cc" className="underline">
+                  hi@jchang.cc
                 </a>
               </div>
             </header>
