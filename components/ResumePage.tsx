@@ -1,9 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { useRef } from "react";
 import Link from "next/link";
-import { useReactToPrint } from "react-to-print";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -26,42 +24,15 @@ export function ResumePage({
 }) {
   const [darkMode, setDarkMode] = React.useState(false);
   const [paperSize, setPaperSize] = React.useState<"letter" | "a4">("letter");
-  const componentRef = useRef<HTMLDivElement>(null);
   const pageSize = paperSize === "letter" ? "215.9mm 279.4mm" : "210mm 297mm";
-
-  const handlePrint = useReactToPrint({
-    documentTitle,
-    contentRef: componentRef,
-    pageStyle: `
-      @page {
-        size: ${pageSize};
-        margin: 0mm !important;
-      }
-      @media print {
-        html, body {
-          width: ${paperSize === "letter" ? "215.9mm" : "210mm"} !important;
-          height: ${paperSize === "letter" ? "279.4mm" : "297mm"} !important;
-          margin: 0 !important;
-          padding: 0 !important;
-          box-sizing: border-box !important;
-        }
-        body {
-          -webkit-print-color-adjust: exact !important;
-          print-color-adjust: exact !important;
-        }
-      }
-    `,
-    onPrintError: (error) => console.log(error),
-    onAfterPrint: () => console.log("Printed successfully"),
-  });
 
   const toggleDarkMode = () => {
     setDarkMode(!darkMode);
   };
 
-  const handlePrintClick = (event: React.MouseEvent<HTMLButtonElement>) => {
-    event.preventDefault();
-    handlePrint();
+  const handlePrintClick = () => {
+    document.title = documentTitle;
+    window.print();
   };
 
   return (
@@ -129,7 +100,6 @@ export function ResumePage({
 
         <div className="resume-stage mx-auto p-6 print:m-0 print:p-0">
           <div
-            ref={componentRef}
             data-resume-sheet
             className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 dark:border-gray-800 rounded-xl shadow-lg print:rounded-none print:border-0 print:shadow-none print:m-0 ${
               paperSize === "letter"
