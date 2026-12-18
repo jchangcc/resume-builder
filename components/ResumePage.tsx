@@ -32,45 +32,14 @@ export function ResumePage({
 
   const handlePrintClick = () => {
     document.title = documentTitle;
+    document.documentElement.dataset.paper = paperSize;
     window.print();
   };
 
   return (
     <div className={darkMode ? "dark" : ""}>
-      <style>{`
-        @media print {
-          @page {
-            size: ${pageSize};
-            margin: 0;
-          }
-          html, body {
-            margin: 0 !important;
-            padding: 0 !important;
-            background: white !important;
-            -webkit-print-color-adjust: exact !important;
-            print-color-adjust: exact !important;
-          }
-          nextjs-portal,
-          next-route-announcer {
-            display: none !important;
-          }
-          .resume-stage {
-            margin: 0 !important;
-            padding: 0 !important;
-          }
-          .resume-sheet {
-            margin: 0 !important;
-            padding: 56px !important;
-            width: auto !important;
-            height: auto !important;
-            border: none !important;
-            box-shadow: none !important;
-            border-radius: 0 !important;
-          }
-        }
-      `}</style>
-      <div className="min-h-screen bg-background text-foreground print:min-h-0 print:bg-white">
-        <div className="resume-chrome fixed inset-x-4 top-4 z-10 flex flex-wrap items-center gap-2 print:hidden">
+      <div className="min-h-screen bg-background text-foreground">
+        <div className="resume-chrome fixed inset-x-4 top-4 z-10 flex flex-wrap items-center gap-2">
           <Button
             variant={variant === "public" ? "default" : "outline"}
             asChild
@@ -111,10 +80,10 @@ export function ResumePage({
           </div>
         </div>
 
-        <div className="resume-stage mx-auto p-6 print:m-0 print:p-0">
+        <div className="resume-stage mx-auto p-6">
           <div
             data-resume-sheet
-            className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 dark:border-gray-800 rounded-xl shadow-lg print:rounded-none print:border-0 print:shadow-none print:m-0 print:h-auto print:w-auto ${
+            className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 dark:border-gray-800 rounded-xl shadow-lg ${
               paperSize === "letter"
                 ? "h-[279.4mm] w-[215.9mm]"
                 : "h-[297mm] w-[210mm]"

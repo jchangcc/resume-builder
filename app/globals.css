@@ -57,3 +57,43 @@
     @apply font-sans antialiased bg-background text-foreground;
   }
 }
+
+@page {
+  size: letter;
+  margin: 0;
+}
+
+html[data-paper="a4"] {
+  @page {
+    size: A4;
+  }
+}
+
+@media print {
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .resume-chrome {
+    display: none !important;
+  }
+
+  .resume-stage {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .resume-sheet {
+    margin: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+}
