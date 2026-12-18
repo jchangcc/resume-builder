@@ -213,6 +213,15 @@ export function ResumePage({
 
                     <div className="space-y-3">
                       <Experience
+                        title="Hardware Metagraph"
+                        period="2026"
+                        bullets={[
+                          "Redesigned the Metagraph experience to help engineers navigate hardware hierarchies, inspect subsystem connections, and find the files and context behind a component or subsystem.",
+                        ]}
+                        variant="paragraph"
+                      />
+
+                      <Experience
                         title="Agentic Image & Video Creation"
                         period="2025"
                         bullets={[
