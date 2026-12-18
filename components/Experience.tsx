@@ -15,8 +15,15 @@ export function Experience({
 
   return (
     <div className="print:break-inside-avoid">
-      <h3 className="text-sm font-semibold">{title}</h3>
-      {periods.map((line) => (
+      <h3 className="text-sm font-semibold">
+        {title}
+        {variant === "paragraph" && periods.length === 1 ? (
+          <span className="font-medium text-muted-foreground">
+            {" "}{periods[0]}
+          </span>
+        ) : null}
+      </h3>
+      {variant === "paragraph" && periods.length === 1 ? null : periods.map((line) => (
         <p
           key={line}
           className="text-sm font-medium text-muted-foreground mb-0.5"
