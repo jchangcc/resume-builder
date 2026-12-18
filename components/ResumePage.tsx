@@ -160,32 +160,40 @@ export function ResumePage({
               <div className="mb-6 border-b border-gray-300 dark:border-gray-800" />
             ) : null}
 
-            <div className="grid grid-cols-[1fr_1fr] gap-10 mb-3">
-              <section>
-                <div className="mb-5">
-                  <h2 className="mb-2 text-base font-semibold">Education</h2>
-                  <div>
-                    <h3 className="text-sm font-semibold">
-                      Carnegie Mellon University
-                      {variant === "public" ? (
-                        <>
-                          {" "}
-                          <span className="font-medium text-muted-foreground">
-                            2015 - 2018
-                          </span>
-                        </>
-                      ) : null}
-                    </h3>
-                    {variant === "perm" ? (
-                      <p className="text-sm font-medium text-muted-foreground mb-0.5">
-                        08/31/2015 – 12/19/2018
-                      </p>
+            <div className="grid grid-cols-[1fr_1fr] gap-x-10 mb-5">
+              <div>
+                <h2 className="mb-2 text-base font-semibold">Education</h2>
+                <div>
+                  <h3 className="text-sm font-semibold">
+                    Carnegie Mellon University
+                    {variant === "public" ? (
+                      <>
+                        {" "}
+                        <span className="font-medium text-muted-foreground">
+                          2015 - 2018
+                        </span>
+                      </>
                     ) : null}
-                    <p className="text-sm">B.S. in Information Systems</p>
-                  </div>
+                  </h3>
+                  {variant === "perm" ? (
+                    <p className="text-sm font-medium text-muted-foreground mb-0.5">
+                      08/31/2015 – 12/19/2018
+                    </p>
+                  ) : null}
+                  <p className="text-sm">B.S. in Information Systems</p>
                 </div>
-                <h2 className="mb-2 text-base font-semibold">Experience</h2>
+              </div>
+              <div>
+                <h2 className="mb-2 text-base font-semibold">
+                  Skills & Tools
+                </h2>
+                <p className="text-sm">Claude, Figma, Paper</p>
+              </div>
+            </div>
 
+            <div className="grid grid-cols-[1fr_1fr] gap-x-10 mb-3">
+              <section>
+                <h2 className="mb-2 text-base font-semibold">Experience</h2>
                 <div className="space-y-3">
                   {experience.map((role) => (
                     <Experience
@@ -199,16 +207,9 @@ export function ResumePage({
                 </div>
               </section>
 
-              <div className="space-y-5">
-                <div className="space-y-1.5">
-                  <h2 className="mb-2 text-base font-semibold">
-                    Skills & Tools
-                  </h2>
-                  <p className="text-sm">Claude, Figma, Paper</p>
-                </div>
-                <section>
-                  <div className="mb-5">
-                    <h2 className="mb-2 text-base font-semibold">Projects</h2>
+              <section>
+                <div className="mb-5">
+                  <h2 className="mb-2 text-base font-semibold">Projects</h2>
 
                     <div className="space-y-3">
                       <Experience
@@ -267,7 +268,6 @@ export function ResumePage({
                     </div>
                   </div>
                 </section>
-              </div>
             </div>
           </div>
         </div>
