@@ -86,7 +86,7 @@ export function ResumePage({
         }
       `}</style>
       <div className="min-h-screen bg-background text-foreground print:min-h-0 print:bg-white">
-        <div className="resume-chrome fixed left-4 top-4 z-10 flex gap-2 print:hidden">
+        <div className="resume-chrome fixed inset-x-4 top-4 z-10 flex flex-wrap items-center gap-2 print:hidden">
           <Button
             variant={variant === "public" ? "default" : "outline"}
             asChild
@@ -96,8 +96,8 @@ export function ResumePage({
           <Button variant={variant === "perm" ? "default" : "outline"} asChild>
             <Link href="/perm">PERM dates</Link>
           </Button>
-        </div>
-        <div className="resume-chrome fixed right-4 top-4 z-10 flex gap-2 print:hidden">
+          <div className="flex-1" />
+          <div className="flex gap-2">
           <Button variant="outline" size="icon" onClick={toggleDarkMode}>
             {darkMode ? (
               <Sun className="h-4 w-4" />
@@ -124,6 +124,7 @@ export function ResumePage({
             <ArrowDownToLine className="h-4 w-4" />
             Export PDF
           </Button>
+          </div>
         </div>
 
         <div className="resume-stage mx-auto p-6 print:m-0 print:p-0">
