@@ -54,6 +54,19 @@ export function ResumePage({
           next-route-announcer {
             display: none !important;
           }
+          .resume-stage {
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+          .resume-sheet {
+            margin: 0 !important;
+            padding: 56px !important;
+            width: auto !important;
+            height: auto !important;
+            border: none !important;
+            box-shadow: none !important;
+            border-radius: 0 !important;
+          }
         }
       `}</style>
       <div className="min-h-screen bg-background text-foreground print:min-h-0 print:bg-white">
@@ -101,7 +114,7 @@ export function ResumePage({
         <div className="resume-stage mx-auto p-6 print:m-0 print:p-0">
           <div
             data-resume-sheet
-            className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 dark:border-gray-800 rounded-xl shadow-lg print:rounded-none print:border-0 print:shadow-none print:m-0 ${
+            className={`resume-sheet mx-auto bg-background p-14 border-2 border-gray-200 dark:border-gray-800 rounded-xl shadow-lg print:rounded-none print:border-0 print:shadow-none print:m-0 print:h-auto print:w-auto ${
               paperSize === "letter"
                 ? "h-[279.4mm] w-[215.9mm]"
                 : "h-[297mm] w-[210mm]"
