@@ -213,6 +213,15 @@ export function ResumePage({
 
                     <div className="space-y-3">
                       <Experience
+                        title="Spaces: A Freeform Canvas"
+                        period="2026"
+                        bullets={[
+                          "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. Within six months, over half of web app users opened a Space weekly.",
+                        ]}
+                        variant="paragraph"
+                      />
+
+                      <Experience
                         title="Hardware Metagraph"
                         period="2026"
                         bullets={[
