@@ -11,8 +11,7 @@ const hedraBullets = [
 ];
 
 const gumroadBullets = [
-  "Worked with the CEO to ship features for Gumroad, Flexile, and Helper.",
-  "Built designs directly in code and shipped to millions of users.",
+  "Worked with the CEO to ship features for Gumroad, Flexile, and Helper to millions of users.",
 ];
 
 const procreateBullets = [
@@ -31,8 +30,15 @@ const huemorBullets = [
 /** Public resume. Year ranges only; this stays the default at `/`. */
 export const publicExperience: ResumeRole[] = [
   {
+    title: "Senior Product Designer at Arena Physica",
+    period: "2026 - Present",
+    bullets: [
+      "Designing Atlas, Arena's EMSI and RF system design tool, including the metagraph canvas, editing workflows, and the shared design system.",
+    ],
+  },
+  {
     title: "Product Designer at Hedra",
-    period: "2025 - Present",
+    period: "2025 - 2026",
     bullets: hedraBullets,
   },
   {
@@ -41,7 +47,7 @@ export const publicExperience: ResumeRole[] = [
     bullets: gumroadBullets,
   },
   {
-    title: "UI/UX Designer at Procreate",
+    title: "UX/UI Designer at Procreate",
     period: "2023 – 2025",
     bullets: procreateBullets,
   },
@@ -90,7 +96,7 @@ export const permExperience: ResumeRole[] = [
     bullets: gumroadBullets,
   },
   {
-    title: "UI/UX Designer at Procreate",
+    title: "UX/UI Designer at Procreate",
     period: "07/03/2023 – 03/14/2025",
     bullets: procreateBullets,
   },

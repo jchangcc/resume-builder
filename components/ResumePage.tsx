@@ -75,8 +75,7 @@ export function ResumePage({
               Jason Chang
             </h1>
             <p className="max-w-[450px] text-sm font-medium mb-1">
-              I&apos;m a product designer. I craft human interfaces that
-              conform necessary function into intuitive form.
+              I design intelligent interfaces made for humans.
             </p>
             <div className="mb-3 text-sm flex items-center gap-2">
               <a href="https://jchang.cc" className="underline">
@@ -136,7 +135,7 @@ export function ResumePage({
                 <h2 className="mb-2 text-base font-semibold">
                   Skills & Tools
                 </h2>
-                <p className="text-sm">Claude, Figma, Paper</p>
+                <p className="text-sm">Figma, Claude</p>
               </div>
               <section>
                   <h2 className="mb-2 text-base font-semibold">Projects</h2>
@@ -155,7 +154,7 @@ export function ResumePage({
                       title="Spaces: A Freeform Canvas"
                       period="2026"
                       bullets={[
-                        "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 a month.",
+                        "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 images and videos a month.",
                       ]}
                       variant="paragraph"
                     />
