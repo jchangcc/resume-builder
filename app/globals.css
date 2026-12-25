@@ -67,6 +67,8 @@
 @media print {
   .resume-page {
     min-height: 0;
+    /* Keep the extra public role on one letter page without crowding the preview. */
+    --sheet-padding: 3rem;
   }
 
   body {

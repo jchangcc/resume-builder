@@ -70,15 +70,14 @@ export function ResumePage({
           data-resume-sheet
           className="resume-sheet mx-auto bg-background border-2 border-gray-200 rounded-xl shadow-lg"
         >
-          <header className="mb-6">
+          <header className="mb-4">
             <h1 className="mb-2 text-3xl font-semibold tracking-tight">
               Jason Chang
             </h1>
             <p className="max-w-[450px] text-sm font-medium mb-1">
-              I&apos;m a product designer. I craft human interfaces that
-              conform necessary function into intuitive form.
+              I design intelligent interfaces made for humans.
             </p>
-            <div className="mb-3 text-sm flex items-center gap-2">
+            <div className="mb-2 text-sm flex items-center gap-2">
               <a href="https://jchang.cc" className="underline">
                 jchang.cc
               </a>{" "}
@@ -90,12 +89,12 @@ export function ResumePage({
           </header>
 
           {variant === "public" ? (
-            <div className="mb-6 border-b border-gray-300" />
+            <div className="mb-4 border-b border-gray-300" />
           ) : null}
 
           <div className="grid grid-cols-[1fr_1fr] gap-10">
             <section>
-              <div className="mb-5">
+              <div className="mb-4">
                 <h2 className="mb-2 text-base font-semibold">Education</h2>
                 <div>
                   <h3 className="text-sm font-semibold">
@@ -118,7 +117,7 @@ export function ResumePage({
                 </div>
               </div>
               <h2 className="mb-2 text-base font-semibold">Experience</h2>
-              <div className="space-y-3">
+              <div className="space-y-2">
                 {experience.map((role) => (
                   <Experience
                     key={role.title}
@@ -131,17 +130,17 @@ export function ResumePage({
               </div>
             </section>
 
-            <div className="space-y-5">
+            <div className="space-y-4">
               <div className="space-y-1.5">
                 <h2 className="mb-2 text-base font-semibold">
                   Skills & Tools
                 </h2>
-                <p className="text-sm">Claude, Figma, Paper</p>
+                <p className="text-sm">Figma, Claude</p>
               </div>
               <section>
                   <h2 className="mb-2 text-base font-semibold">Projects</h2>
 
-                  <div className="space-y-3">
+                  <div className="space-y-2.5">
                     <Experience
                       title="Hardware Metagraph"
                       period="2026"
@@ -155,7 +154,7 @@ export function ResumePage({
                       title="Spaces: A Freeform Canvas"
                       period="2026"
                       bullets={[
-                        "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 a month.",
+                        "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 images and videos a month.",
                       ]}
                       variant="paragraph"
                     />
