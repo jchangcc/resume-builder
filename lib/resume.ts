@@ -33,7 +33,7 @@ export const publicExperience: ResumeRole[] = [
     title: "Senior Product Designer at Arena Physica",
     period: "2026 - Present",
     bullets: [
-      "Designing Atlas, Arena's EMSI and RF system design tool, including the metagraph canvas, editing workflows, and the shared design system.",
+      "Designing Atlas, Arena's EMSI and RF system design tool, covering the metagraph canvas, editing workflows, and shared design system.",
     ],
   },
   {
