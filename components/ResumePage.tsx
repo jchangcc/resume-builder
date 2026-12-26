@@ -77,11 +77,11 @@ export function ResumePage({
             <p className="max-w-[450px] text-sm font-medium mb-1">
               I design intelligent interfaces made for humans.
             </p>
-            <div className="mb-2 flex items-center gap-2 font-mono text-sm">
+            <div className="mb-2 text-sm flex items-center gap-2">
               <a href="https://jchang.cc" className="underline">
                 jchang.cc
               </a>{" "}
-              <span className="text-xs">|</span>
+              <span className="text-xs font-medium">|</span>
               <a href="mailto:hi@jchang.cc" className="underline">
                 hi@jchang.cc
               </a>
@@ -101,14 +101,14 @@ export function ResumePage({
                   {variant === "public" ? (
                     <>
                       {" "}
-                      <span className="font-mono text-sm font-normal text-muted-foreground">
+                      <span className="font-medium text-muted-foreground">
                         2015 - 2018
                       </span>
                     </>
                   ) : null}
                 </h3>
                 {variant === "perm" ? (
-                  <p className="font-mono text-sm font-normal text-muted-foreground mb-0.5">
+                  <p className="text-sm font-medium text-muted-foreground mb-0.5">
                     08/31/2015 – 12/19/2018
                   </p>
                 ) : null}

@@ -18,7 +18,7 @@ export function Experience({
       <h3 className="text-sm font-semibold">
         {title}
         {variant === "paragraph" && periods.length === 1 ? (
-          <span className="font-mono text-sm font-normal text-muted-foreground">
+          <span className="font-medium text-muted-foreground">
             {" "}{periods[0]}
           </span>
         ) : null}
@@ -26,7 +26,7 @@ export function Experience({
       {variant === "paragraph" && periods.length === 1 ? null : periods.map((line) => (
         <p
           key={line}
-          className="font-mono text-sm font-normal text-muted-foreground mb-0.5"
+          className="text-sm font-medium text-muted-foreground mb-0.5"
         >
           {line}
         </p>
