@@ -77,11 +77,11 @@ export function ResumePage({
             <p className="max-w-[450px] text-sm font-medium mb-1">
               I design intelligent interfaces made for humans.
             </p>
-            <div className="mb-2 text-sm flex items-center gap-2">
+            <div className="mb-2 flex items-center gap-2 font-mono text-sm">
               <a href="https://jchang.cc" className="underline">
                 jchang.cc
               </a>{" "}
-              <span className="text-xs font-medium">|</span>
+              <span className="text-xs">|</span>
               <a href="mailto:hi@jchang.cc" className="underline">
                 hi@jchang.cc
               </a>
@@ -92,30 +92,35 @@ export function ResumePage({
             <div className="mb-4 border-b border-gray-300" />
           ) : null}
 
-          <div className="grid grid-cols-[1fr_1fr] gap-10">
-            <section>
-              <div className="mb-4">
-                <h2 className="mb-2 text-base font-semibold">Education</h2>
-                <div>
-                  <h3 className="text-sm font-semibold">
-                    Carnegie Mellon University
-                    {variant === "public" ? (
-                      <>
-                        {" "}
-                        <span className="font-medium text-muted-foreground">
-                          2015 - 2018
-                        </span>
-                      </>
-                    ) : null}
-                  </h3>
-                  {variant === "perm" ? (
-                    <p className="text-sm font-medium text-muted-foreground mb-0.5">
-                      08/31/2015 – 12/19/2018
-                    </p>
+          <div className="grid grid-cols-[1fr_1fr] gap-x-10 gap-y-4">
+            <div>
+              <h2 className="mb-2 text-base font-semibold">Education</h2>
+              <div>
+                <h3 className="text-sm font-semibold">
+                  Carnegie Mellon University
+                  {variant === "public" ? (
+                    <>
+                      {" "}
+                      <span className="font-mono text-sm font-normal text-muted-foreground">
+                        2015 - 2018
+                      </span>
+                    </>
                   ) : null}
-                  <p className="text-sm">B.S. in Information Systems</p>
-                </div>
+                </h3>
+                {variant === "perm" ? (
+                  <p className="font-mono text-sm font-normal text-muted-foreground mb-0.5">
+                    08/31/2015 – 12/19/2018
+                  </p>
+                ) : null}
+                <p className="text-sm">B.S. in Information Systems</p>
               </div>
+            </div>
+            <div>
+              <h2 className="mb-2 text-base font-semibold">Skills & Tools</h2>
+              <p className="text-sm">Figma, Claude</p>
+            </div>
+
+            <section>
               <h2 className="mb-2 text-base font-semibold">Experience</h2>
               <div className="space-y-2">
                 {experience.map((role) => (
@@ -130,82 +135,73 @@ export function ResumePage({
               </div>
             </section>
 
-            <div className="space-y-4">
-              <div className="space-y-1.5">
-                <h2 className="mb-2 text-base font-semibold">
-                  Skills & Tools
-                </h2>
-                <p className="text-sm">Figma, Claude</p>
+            <section>
+              <h2 className="mb-2 text-base font-semibold">Projects</h2>
+              <div className="space-y-2.5">
+                <Experience
+                  title="Hardware Metagraph"
+                  period="2026"
+                  bullets={[
+                    "Redesigned the Metagraph experience to help engineers navigate hardware hierarchies, inspect subsystem connections, and find the files and context behind a component or subsystem.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="Spaces: A Freeform Canvas"
+                  period="2026"
+                  bullets={[
+                    "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 images and videos a month.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="Agentic Image & Video Creation"
+                  period="2025"
+                  bullets={[
+                    "Designed a video agent that acts as a creative collaborator: users describe what they want, and the agent helps them refine and assemble it on a timeline until they have a video they can export.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="AI Video Timeline"
+                  period="2025"
+                  bullets={[
+                    "Designed an AI-powered video timeline and accessible editing experience for creators who prefer simplicity over traditional tools.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="Procreate Help Center Redesign"
+                  period="2025"
+                  bullets={[
+                    "Led redesign of Procreate's Help Center with a new design system and unified forum support.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="Open Source Gumroad's Design System"
+                  period="2024"
+                  bullets={[
+                    "Published Gumroad's design system to the public to support open sourcing Gumroad.",
+                  ]}
+                  variant="paragraph"
+                />
+
+                <Experience
+                  title="Procreate Dreams Reveal and Launch"
+                  period="2023"
+                  bullets={[
+                    "Designed all digital marketing experiences for the launch of Procreate Dreams, the new flagship animation app from Procreate.",
+                  ]}
+                  variant="paragraph"
+                />
               </div>
-              <section>
-                  <h2 className="mb-2 text-base font-semibold">Projects</h2>
-
-                  <div className="space-y-2.5">
-                    <Experience
-                      title="Hardware Metagraph"
-                      period="2026"
-                      bullets={[
-                        "Redesigned the Metagraph experience to help engineers navigate hardware hierarchies, inspect subsystem connections, and find the files and context behind a component or subsystem.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="Spaces: A Freeform Canvas"
-                      period="2026"
-                      bullets={[
-                        "One of two product designers on a freeform canvas for AI image and video creation. Shipped June 2026. More than half of our users were generating 500,000 images and videos a month.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="Agentic Image & Video Creation"
-                      period="2025"
-                      bullets={[
-                        "Designed a video agent that acts as a creative collaborator: users describe what they want, and the agent helps them refine and assemble it on a timeline until they have a video they can export.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="AI Video Timeline"
-                      period="2025"
-                      bullets={[
-                        "Designed an AI-powered video timeline and accessible editing experience for creators who prefer simplicity over traditional tools.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="Procreate Help Center Redesign"
-                      period="2025"
-                      bullets={[
-                        "Led redesign of Procreate's Help Center with a new design system and unified forum support.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="Open Source Gumroad's Design System"
-                      period="2024"
-                      bullets={[
-                        "Published Gumroad's design system to the public to support open sourcing Gumroad.",
-                      ]}
-                      variant="paragraph"
-                    />
-
-                    <Experience
-                      title="Procreate Dreams Reveal and Launch"
-                      period="2023"
-                      bullets={[
-                        "Designed all digital marketing experiences for the launch of Procreate Dreams, the new flagship animation app from Procreate.",
-                      ]}
-                      variant="paragraph"
-                    />
-                  </div>
-              </section>
-            </div>
+            </section>
           </div>
         </div>
       </div>
