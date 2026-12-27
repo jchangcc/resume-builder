@@ -1,7 +1,12 @@
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "@/app/globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const uncutSans = localFont({
+  src: "./fonts/UncutSans-Variable.woff2",
+  variable: "--font-uncut-sans",
+  weight: "300 700",
+  display: "swap",
+});
 
 export const metadata = {
   title: "Jason Chang — Resume",
@@ -14,8 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className={inter.className}>{children}</body>
+    <html lang="en" className={uncutSans.variable}>
+      <body className="font-sans antialiased">{children}</body>
     </html>
   );
 }
